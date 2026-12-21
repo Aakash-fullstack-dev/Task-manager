@@ -7,6 +7,9 @@ import user from "./models/user.js";
 import bcrypt from "bcryptjs"
 import jwt from "jsonwebtoken"
 import authMiddleware from "./middleware/authmiddleware.js";
+import dns from "node:dns";
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 
 dotenv.config();
@@ -266,6 +269,8 @@ app.post("/api/auth/login", async (req, res) => {
   }
 )
 
-app.listen(5000, () => {
-  console.log("server is running on port 5000");
-});
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT,() => { 
+  console.log(`Server is running on port ${PORT}`)
+} )
