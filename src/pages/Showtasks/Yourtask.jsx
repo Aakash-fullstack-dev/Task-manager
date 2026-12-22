@@ -7,7 +7,7 @@ const Yourtask = ({ taskinput, settaskinput , setdeleteTask , } ) => {
   const [editingTask, seteditingTask] = useState(null)
   const [editform, seteditform] = useState({
     task: "",
-    priority: "meadium",
+    priority: "medium",
     assignedTo: "",
     dueDate: "",
     status: "pending"
