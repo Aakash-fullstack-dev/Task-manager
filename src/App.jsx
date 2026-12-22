@@ -2,7 +2,7 @@ import React from 'react'
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 import Task from './pages/Task';
 import Dashbord from './pages/Dashbord';
-import Navbar from './pages/navbar';
+import Navbar from './pages/Navbar';
 import Settings from './pages/Abouticons/Settings';
 import About from './pages/Abouticons/About';
 import Information from './pages/Abouticons/Information'
