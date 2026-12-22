@@ -23,7 +23,7 @@ const handleDelete = async (id) => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/tasks/${id}`,
+      `https://task-manager-zcqh.onrender.com/api/tasks/${id}`,
       {
         method: "DELETE",
         headers: {
@@ -77,7 +77,7 @@ const handleEdit = async () => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/tasks/${editingTask._id}`,
+      `https://task-manager-zcqh.onrender.com/api/tasks/${editingTask._id}`,
       {
         method: "PUT",
         headers: {
@@ -221,7 +221,7 @@ onClick={async () => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/tasks/${item._id}`,
+      `https://task-manager-zcqh.onrender.com/api/tasks/${item._id}`,
       {
         method: "PATCH",
         headers: {

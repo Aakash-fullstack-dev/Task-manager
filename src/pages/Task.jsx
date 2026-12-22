@@ -23,7 +23,7 @@ const Task = () => {
       
     const token = localStorage.getItem("token")
 
-    const response = await fetch("http://localhost:5000/api/tasks",{
+    const response = await fetch("https://task-manager-zcqh.onrender.com/api/tasks",{
       method: "GET",
       headers: {
         Authorization: `Bearer ${token}`
