@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react"; 
 import Dashbord from "./Dashbord"; 
-import Navbar from "./navbar"; 
+import Navbar from "./Navbar";
 import Taskcount from "./Leftdashbord/Taskcount"; 
 import Taskadd from "./Taskadd"; 
 import Yourtask from "./Showtasks/Yourtask"; 
