@@ -60,11 +60,11 @@ const Task = () => {
     <Dashbord  />  
     </div> 
  
-    <div> 
+    <div className="min-h-[170px]"> 
       <Taskadd taskinput={taskinput} settaskinput={settaskinput} /> 
     </div> 
  
- <div className="flex gap-4 items-start">
+ <div className="flex gap-4 items-start ">
 <div className="flex w-full gap-4 items-start">
 
   <div className="w-1/2 min-w-0">
@@ -75,7 +75,7 @@ const Task = () => {
     />
   </div>
 
-  <div className="w-1/2 min-w-0 mt-23">
+  <div className="w-1/2 min-h-0 ">
     <TimeTracker />
   </div>
 

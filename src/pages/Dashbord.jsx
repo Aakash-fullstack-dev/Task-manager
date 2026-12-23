@@ -1,76 +1,148 @@
-import React from 'react'
-import { useState } from 'react'
+
+import React, { useState } from 'react'
 
 const Dashbord = () => {
-  
-  const  [show, setshow] = useState(true);
-  const [projectshow, setprojectshow] = useState(true)
 
+  const [show, setshow] = useState(true)
+  const [projectshow, setprojectshow] = useState(true)
+  const [teamshow, setteamshow] = useState(true)
 
   return (
-    <div className='fixed left-1 top-1 h-screen'>
-        <div className=' fixed   border border-t bg-white  border-gray-200 shadow-[0_0_8px_rgba(0,0,0,0.1)]  h-171.5 w-45 rounded-l-2xl  '>
-        <div className='flex justify-between'>
-        
-          <button className='text-white mr-4 cursor-pointer'>+</button> 
-          </div>
-          {show && (
-             <div className='text-green-100 mt-5'>
-            <ul className='flex flex-col gap-2 font-[inter] text-[14.5px] mb-3 '>
-                <li className='hover:bg-gray-200 rounded-sm transition-all duration-200 ml-2 w-40 pl-2 text-gray-600'> 😀  Dashbord</li>
-                <li className='hover:bg-gray-200 rounded-sm transition-all duration-200  ml-2 w-40 pl-2 text-gray-600'>😀 My Task</li>
-                <li className='hover:bg-gray-200 rounded-sm transition-all duration-200  ml-2 w-40 pl-2 text-gray-600'>😀 Index</li>
-                <li className='hover:bg-gray-200 rounded-sm transition-all duration-200  ml-2 w-40 pl-2 text-gray-600'>😀 Calender</li>
-                <li className='hover:bg-gray-200 rounded-sm transition-all duration-200  ml-2 w-40 pl-2 text-gray-600'>😀 Report</li>
-                <li  className='hover:bg-gray-200 rounded-sm transition-all duration-200  ml-2 w-40 pl-2 text-gray-600'>😀 Portfolio</li>
-            </ul>
-            </div>
-          )}
-          <div>
-           
-            <div className='flex justify-between'>
-                <button className=' cursor-pointer text-[15px] text-slate-500 ml-2 pr-25 ' 
-                   onClick={()=>{
-                    setprojectshow(true)
-                    console.log("project component is working fine")
-                    {projectshow && (
-                      setprojectshow(false)
-                    )}
-                   }}>Project</button>
-                <button className='text-white mr-4'>+</button>
-            </div>
+    <div className="fixed left-1 top-1 h-screen z-20">
 
-            {projectshow && (
-                <div className='text-white'>
-              <ul className='flex flex-col gap-3 font-[inter] text-[13.5] mb-3 mt-5'>
-               <li className='hover:bg-gray-200 rounded-sm transition-all duration-150 ml-2 w-40 pl-2 text-gray-700'>Product Management </li>
-               <li className='hover:bg-gray-200 rounded-sm transition-all duration-150 ml-2 w-40 pl-2 text-gray-700'>Project Manager</li>
-               <li className='hover:bg-gray-200 rounded-sm transition-all duration-150 ml-2 w-40 pl-2 text-gray-700'>Netflix RE website</li>
-              </ul>
-            </div>
-            )}
+      <div className="h-[calc(100vh-8px)] w-45 bg-white border border-slate-200 shadow-sm rounded-l-2xl flex flex-col">
 
-            <div className='flex justify-between'>
-              <button className='cursor-pointer text-[15px] text-slate-500 ml-2 pr-25'>Team</button>
-              <button className='text-white mr-4'>+</button>
-            </div>
-
-              <div className='text-white'>
-              <ul className='flex flex-col gap-3 font-[inter] text-[13.5] mb-8 mt-5'>
-               <li className='hover:bg-gray-200 rounded-sm transition-all duration-150 ml-2 w-40 pl-2 text-gray-600'>All Team </li>
-               <li className='hover:bg-gray-200 rounded-sm transition-all duration-150 ml-2 w-40 pl-2 text-gray-600'>product team</li>
-               </ul>
-            </div>
-
-            <div className=' fixed flex flex-col items-start font-sans text-sm font-medium  gap-2  text-white mt-15'>
-              <button className=' pr-20 ml-2 pl-2 rounded-md hover:bg-gray-200 text-gray-600'>Invite team</button>
-              <button className=' pr-25.5 ml-2 pl-2 rounded-md hover:bg-gray-200 text-gray-600'>Support</button>
-              <button className=' pr-25.5 ml-2 pl-2 rounded-md hover:bg-gray-200 text-gray-600'>Settings</button>
-            </div>
-
-
-            </div>  
+        {/* Top section */}
+        <div className="px-4 pt-6 pb-4 border-b border-slate-100">
+          <h1 className="text-lg font-bold text-slate-800">
+            Taskbito
+          </h1>
+          <p className="text-xs text-slate-400 mt-1">
+            Workspace
+          </p>
         </div>
+
+        {/* Main menu */}
+        <div className="px-2 pt-5">
+
+          <button
+            onClick={() => setshow(!show)}
+            className="w-full flex justify-between items-center px-2 mb-3 text-xs font-semibold text-slate-400 uppercase"
+          >
+            Menu
+            <span>{show ? "−" : "+"}</span>
+          </button>
+
+          {show && (
+            <ul className="flex flex-col gap-1 text-sm">
+
+              <li className="bg-blue-50 text-blue-600 rounded-lg px-3 py-2 font-medium cursor-pointer">
+                🏠 Dashboard
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer transition">
+                📋 My Tasks
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer transition">
+                📊 Index
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer transition">
+                📅 Calendar
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer transition">
+                📈 Reports
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer transition">
+                💼 Portfolio
+              </li>
+
+            </ul>
+          )}
+
+        </div>
+
+        {/* Projects section */}
+        <div className="px-2 mt-7">
+
+          <button
+            onClick={() => setprojectshow(!projectshow, console.log(projectshow))
+            }
+            
+            className="w-full flex justify-between items-center px-2 text-sm font-semibold text-slate-500"
+          >
+            Projects
+            <span>{projectshow ? "−" : "+"}</span>
+          </button>
+
+          {projectshow && (
+            <ul className="flex flex-col gap-1 mt-3 text-xs">
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer">
+                Product Management
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer">
+                Project Manager
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer">
+                Netflix RE Website
+              </li>
+
+            </ul>
+          )}
+
+        </div>
+
+        {/* Team section */}
+        <div className="px-2 mt-7">
+
+          <button
+            onClick={() => setteamshow(!teamshow)}
+            className="w-full flex justify-between items-center px-2 text-sm font-semibold text-slate-500"
+          >
+            Team
+            <span>{teamshow ? "−" : "+"}</span>
+          </button>
+
+          {teamshow && (
+            <ul className="flex flex-col gap-1 mt-3 text-xs">
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer">
+                All Team
+              </li>
+
+              <li className="text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 cursor-pointer">
+                Product Team
+              </li>
+
+            </ul>
+          )}
+
+        </div>
+
+        {/* Bottom section */}
+        <div className="mt-auto border-t border-slate-100 px-2 py-4 flex flex-col gap-1">
+
+          <button className="text-left text-sm text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 transition">
+            👥 Invite Team
+          </button>
+
+          <button className="text-left text-sm text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 transition">
+            ❓ Support
+          </button>
+
+          <button className="text-left text-sm text-slate-600 hover:bg-slate-100 rounded-lg px-3 py-2 transition">
+            ⚙️ Settings
+          </button>
+
+        </div>
+
+      </div>
     </div>
   )
 }

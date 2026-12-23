@@ -30,7 +30,7 @@ const TimeTracker = () => {
   };
 
   return (
-    <div className="bg-gray-50 border-2 border-gray-200 rounded-xl p-5 w-[660px] min-h-86">
+    <div className="bg-gray-50 border-2 border-gray-200 rounded-xl p-5 max-w-[660px] min-h-86">
 
       <h2 className="text-xl font-semibold text-gray-800">
         Time Tracker

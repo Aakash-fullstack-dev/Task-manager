@@ -6,7 +6,7 @@ const Taskcount = ({taskcount, completetask, deleteTask}) => {
     
 <div>
     
-    <div className='border  bg-white  mt-23  h-87 min-w-2/3 shrink-0 rounded-2xl ml-7 border-gray-300  '>
+    <div className='border  bg-white   h-87 min-w-2/3 shrink-0 rounded-2xl ml-7 border-gray-300  '>
         <div className=' grid grid-cols-2 gap-2 mt-1 ml-1 mr-1  h-[60%] '>
             <div className='  h-29.5 rounded-2xl mb-1 bg-blue-50'>
              
